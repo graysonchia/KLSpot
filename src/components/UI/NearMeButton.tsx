@@ -1,0 +1,3 @@
+"use client";
+import { LocateFixed, LoaderCircle } from "lucide-react";import { useState } from "react";
+export default function NearMeButton({onLocation}:{onLocation:(lat:number,lng:number)=>void}){const [state,setState]=useState<"idle"|"loading"|"error">("idle");const locate=()=>{setState("loading");navigator.geolocation.getCurrentPosition(p=>{onLocation(p.coords.latitude,p.coords.longitude);setState("idle")},()=>setState("error"),{enableHighAccuracy:true});};return <button className={`near-button ${state==="error"?"error":""}`} onClick={locate}>{state==="loading"?<LoaderCircle className="spin" size={18}/>:<LocateFixed size={18}/>} {state==="error"?"Location denied":"Near me"}</button>}

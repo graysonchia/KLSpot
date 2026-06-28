@@ -1,0 +1,20 @@
+import { Spot } from "@/types";
+
+const base = { user_id: "demo-user", image_urls: [], cover_image_url: null, created_at: "2026-06-20T10:00:00Z" };
+export const MOCK_SPOTS: Spot[] = [
+  { ...base, id:"1", name:"Zhongshan Rooftop", category:"viewpoint", address:"Jalan Kampung Attap, KL", latitude:3.1399, longitude:101.6971, description:"A quiet rooftop above one of KL’s most creative buildings. Come at golden hour for a soft skyline and the hum of studios below.", upvotes:284, avg_rating:4.8, review_count:42, is_verified:true },
+  { ...base, id:"2", name:"Lorong Panggung Murals", category:"street_art", address:"Lorong Panggung, Chinatown", latitude:3.1441, longitude:101.6976, description:"A narrow heritage lane brought alive with layered murals, restored shophouses and tiny cafés. Best explored slowly in the early morning.", upvotes:198, avg_rating:4.7, review_count:31 },
+  { ...base, id:"3", name:"Butter + Beans", category:"study", address:"Bangsar, Kuala Lumpur", latitude:3.1301, longitude:101.6728, description:"A calm neighbourhood café with generous tables and good coffee. A reliable corner for reading, sketching, or getting a few focused hours in.", upvotes:156, avg_rating:4.6, review_count:27 },
+  { ...base, id:"4", name:"Bukit Nanas Forest Trail", category:"nature", address:"KL Forest Eco Park", latitude:3.1525, longitude:101.7033, description:"A pocket of ancient rainforest in the middle of the city. The canopy walk delivers an unexpectedly lush reset just minutes from the towers.", upvotes:321, avg_rating:4.9, review_count:58, is_verified:true },
+  { ...base, id:"5", name:"Kwai Chai Hong", category:"hidden_gem", address:"Lorong Panggung, Chinatown", latitude:3.1428, longitude:101.6961, description:"A lovingly restored alley of murals and old-KL stories. Visit on a weekday evening when the lanterns begin to glow.", upvotes:247, avg_rating:4.5, review_count:38 },
+  { ...base, id:"6", name:"Jalan Alor After Dark", category:"food_drink", address:"Jalan Alor, Bukit Bintang", latitude:3.1456, longitude:101.7100, description:"KL’s loud, smoky, delicious supper street. Follow the charcoal scent, order something unfamiliar, and save room for fruit.", upvotes:412, avg_rating:4.7, review_count:89 },
+  { ...base, id:"7", name:"Taman Tugu Nursery Trail", category:"nature", address:"Persiaran Sultan Salahuddin", latitude:3.1549, longitude:101.6825, description:"Shaded forest loops with clear wayfinding and pockets of surprising quiet. An easy nature break close to the city centre.", upvotes:176, avg_rating:4.8, review_count:22 },
+  { ...base, id:"8", name:"RexKL Reading Room", category:"study", address:"Jalan Sultan, Chinatown", latitude:3.1433, longitude:101.6989, description:"Books, brutalist bones and excellent people-watching inside a revived cinema. Pick an upper level nook and stay awhile.", upvotes:265, avg_rating:4.7, review_count:44 },
+  { ...base, id:"9", name:"Taman Connaught Night Market", category:"market", address:"Jalan Cerdas, Cheras", latitude:3.0800, longitude:101.7385, description:"A sprawling Wednesday-night ribbon of snacks, trinkets and neighbourhood energy. Bring cash and a healthy appetite.", upvotes:133, avg_rating:4.4, review_count:19 },
+  { ...base, id:"10", name:"APW Courtyard", category:"hidden_gem", address:"Jalan Riong, Bangsar", latitude:3.1247, longitude:101.6745, description:"A former printing works turned leafy creative compound. Ideal for slow brunches and wandering between small local businesses.", upvotes:192, avg_rating:4.6, review_count:30 },
+];
+
+export const MOCK_REVIEWS = [
+  { id:"r1", spot_id:"1", user_id:"u1", username:"amirwanders", avatar_url:null, rating:5, content:"The sunset from here feels like a secret the city forgot to keep. Go just before 7pm.", created_at:"2026-06-18T10:00:00Z" },
+  { id:"r2", spot_id:"1", user_id:"u2", username:"meilin.eats", avatar_url:null, rating:4, content:"Lovely atmosphere and the whole building is worth exploring. It gets warm, so bring water.", created_at:"2026-06-12T10:00:00Z" },
+];

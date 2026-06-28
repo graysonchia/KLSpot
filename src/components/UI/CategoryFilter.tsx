@@ -1,0 +1,2 @@
+import { CATEGORY_META, SpotCategory } from "@/types";
+export default function CategoryFilter({value,onChange}:{value:SpotCategory|"all";onChange:(v:SpotCategory|"all")=>void}){return <div className="category-filter"><button className={value==="all"?"selected":""} onClick={()=>onChange("all")}>All spots</button>{(Object.entries(CATEGORY_META) as [SpotCategory,typeof CATEGORY_META[SpotCategory]][]).map(([key,m])=><button className={value===key?"selected":""} key={key} onClick={()=>onChange(key)}><i style={{background:m.color}}/>{m.label}</button>)}</div>}

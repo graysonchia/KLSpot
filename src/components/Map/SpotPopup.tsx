@@ -1,0 +1,2 @@
+import Link from "next/link";import { Star, ArrowRight } from "lucide-react";import { CATEGORY_META, Spot } from "@/types";
+export default function SpotPopup({spot}:{spot:Spot}){const m=CATEGORY_META[spot.category];return <div className="spot-popup"><span style={{color:m.color}}>{m.label}</span><h4>{spot.name}</h4><p><Star size={13} fill="currentColor"/> {spot.avg_rating} · {spot.review_count} reviews</p><Link href={`/spots/${spot.id}`}>View spot <ArrowRight size={14}/></Link></div>}

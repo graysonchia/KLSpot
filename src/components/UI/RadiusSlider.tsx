@@ -1,0 +1,1 @@
+export default function RadiusSlider({value,onChange}:{value:number;onChange:(n:number)=>void}){return <div className="radius"><span>Within</span>{[1,5,10].map(n=><button key={n} className={value===n?"selected":""} onClick={()=>onChange(n)}>{n} km</button>)}</div>}
