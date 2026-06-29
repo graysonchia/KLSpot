@@ -1,6 +1,5 @@
 import asyncio
 from sqlalchemy import select
-from geoalchemy2.elements import WKTElement
 from database import SessionLocal
 from models import Category,Spot,User
 
@@ -34,6 +33,6 @@ async def seed():
         existing=set((await db.scalars(select(Spot.name))).all());created=0
         for name,description,category,address,lat,lng in SPOTS:
             if name in existing:continue
-            db.add(Spot(user_id=user.id,name=name,description=description,category=Category(category),address=address,location=WKTElement(f"POINT({lng} {lat})",srid=4326),cover_image_url=None,image_urls=[],upvotes=0));created+=1
+            db.add(Spot(user_id=user.id,name=name,description=description,category=Category(category),address=address,latitude=lat,longitude=lng,cover_image_url=None,image_urls=[],upvotes=0));created+=1
         await db.commit();print(f"Seed complete: {created} spots added ({len(SPOTS)-created} already existed).")
 if __name__=="__main__":asyncio.run(seed())
